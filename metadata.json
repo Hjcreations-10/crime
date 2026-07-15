@@ -1,0 +1,6 @@
+{
+  "name": "Karnataka Police Crime Intelligence Platform",
+  "description": "Secure real-time crime intelligence, criminological link analysis, predictive analytics, and automated Gemini reporting for the Karnataka State Police.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
